@@ -1,0 +1,1 @@
+# generalmind-case-study
